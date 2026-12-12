@@ -131,7 +131,7 @@ final class Fawzia
       </p>
       <p>
         <a href="https://github.com/Fawziatahia/CN-Project">→ View repo</a>
-        <sub>· updated 7 months ago</sub>
+        <sub>· updated 8 months ago</sub>
       </p>
     </td>
   </tr>
@@ -156,7 +156,7 @@ final class Fawzia
   </table>
 </details>
 
-<sub>📂 16 public repositories · auto-synced from the GitHub API on 2026-12-11</sub>
+<sub>📂 16 public repositories · auto-synced from the GitHub API on 2026-12-12</sub>
 <!-- PROJECTS:END -->
 
 <img src="./assets/divider.svg" alt="" width="100%" />
